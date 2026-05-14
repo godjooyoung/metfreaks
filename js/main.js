@@ -76,7 +76,7 @@
     function onSuccess() {
       const next = incrementCount(KEY_SHARE);
       updateShareUI(next);
-      showToast('링크가 복사되었어요! 🔗');
+      showToast('링크가 복사되었어요!!');
     }
     function onFail() {
       showToast('복사에 실패했어요. URL을 직접 복사해 주세요.');
