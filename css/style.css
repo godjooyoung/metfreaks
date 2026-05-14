@@ -1,0 +1,900 @@
+/* 기본 초기화 및 폰트 설정 */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* 기본 reset.css 예시 */
+html, body, div, span, h1, h2, h3, h4, h5, h6, p, a, 
+ul, ol, li, table, article, aside, footer, header, section {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font: inherit;
+    vertical-align: baseline;
+}
+body { line-height: 1.5; }
+ol, ul { list-style: none; }
+table { border-collapse: collapse; border-spacing: 0; }
+
+
+
+/* 엘리스배움체 */
+@font-face {
+    font-family: 'AliceDigitalLearning';
+    src: local('AliceDigitalLearning'),
+			url('/assets/fonts/EliceDigitalBaeum_Regular.ttf') format('ttf'),
+			url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_elice@1.0/EliceDigitalBaeum.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'AliceDigitalLearning';
+		src: local('AliceDigitalLearning Bold'),
+			url('/assets/fonts/EliceDigitalBaeum_Bold.ttf') format('ttf'),
+			url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_elice@1.0/EliceDigitalBaeum-Bd.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+/* 에스코어드림 */
+@font-face {
+    font-family: 'Escoredream';
+    src: local('Escoredream 1 Thin'),
+			url('/assets/fonts/SCDream1.otf') format('otf'),
+			url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-1Thin.woff') format('woff');
+    font-weight: 100;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Escoredream';
+    src: local('Escoredream 2 ExtraLigh'),
+			url('/assets/fonts/SCDream2.otf') format('otf'),
+			url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-2ExtraLight.woff') format('woff');
+    font-weight: 200;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Escoredream';
+    src: local('Escoredream 3 Light'),
+			url('/assets/fonts/SCDream3.otf') format('otf'),
+			url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-3Light.woff') format('woff');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Escoredream';
+    src: local('Escoredream 4 Regular'),
+			url('/assets/fonts/SCDream4.otf') format('otf'),
+			url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-4Regular.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Escoredream';
+    src: local('Escoredream 5 Medium'),
+			url('/assets/fonts/SCDream5.otf') format('otf'),
+			url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-5Medium.woff') format('woff');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Escoredream';
+    src: local('Escoredream 6 Bold'),
+			url('/assets/fonts/SCDream6.otf') format('otf'),
+			url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-6Bold.woff') format('woff');
+    font-weight: 600;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Escoredream';
+    src: local('Escoredream 7 ExtraBold'),
+			url('/assets/fonts/SCDream7.otf') format('otf'),
+			url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-7ExtraBold.woff') format('woff');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Escoredream';
+    src: local('Escoredream 8 Heavy'),
+			url('/assets/fonts/SCDream8.otf') format('otf'),
+			url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-8Heavy.woff') format('woff');
+    font-weight: 800;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Escoredream';
+    src: local('Escoredream 9 Black'),
+			url('/assets/fonts/SCDream9.otf') format('otf'),
+			url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-9Black.woff') format('woff');
+    font-weight: 900;
+    font-display: swap;
+}
+
+
+/* 나눔스퀘어 */
+@font-face {
+    font-family: 'NanumSquare';
+    src: local('NanumSquare L'),
+			url('/assets/fonts/NanumSquareL.ttf') format('ttf');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquare';
+    src: local('NanumSquare R'),
+			url('/assets/fonts/NanumSquareR.ttf') format('ttf');
+    font-weight: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquare';
+    src: local('NanumSquare B'),
+			url('/assets/fonts/NanumSquareB.ttf') format('ttf');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquare';
+    src: local('NanumSquare EB'),
+			url('/assets/fonts/NanumSquareEB.ttf') format('ttf');
+    font-weight: 800;
+    font-display: swap;
+}
+
+/* 나눔스퀘어 네오 */
+@font-face {
+    font-family: 'NanumSquareNeo';
+    src: local('NanumSquareNeo Light'),
+			url('/assets/fonts/NanumSquareNeo-aLt.ttf') format('ttf'),
+			url('https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-aLt.woff2') format('woff2');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquareNeo';
+    src: local('NanumSquareNeo Regular'),
+			url('/assets/fonts/NanumSquareNeo-bRg.ttf') format('ttf'),
+			url('https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-bRg.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'NanumSquareNeo';
+    src: local('NanumSquareNeo Bold'),
+			url('/assets/fonts/NanumSquareNeo-cBd.ttf') format('ttf'),
+			url('https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-cBd.woff2') format('woff2');
+    font-weight: 600;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'NanumSquareNeo';
+    src: local('NanumSquareNeo ExtraBold'),
+			url('/assets/fonts/NanumSquareNeo-dEb.ttf') format('ttf'),
+			url('https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-dEb.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'NanumSquareNeo';
+    src: local('NanumSquareNeo Heavy'),
+			url('/assets/fonts/NanumSquareNeo-eHv.ttf') format('ttf'),
+			url('https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-eHv.woff2') format('woff2');
+    font-weight: 800;
+    font-display: swap;
+}
+
+
+
+body {
+	background-color: #F7F5F2;
+	color: #ffffff;
+	font-family: 'NanumSquare', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	font-weight: 700;
+	line-height: 1.5;
+	letter-spacing : -0.08em;
+	word-break: keep-all;
+	font-size: 0.813rem;
+}
+
+/*루프 애니메이션*/
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+  /*                           ↑ 복사본이 딱 원본 길이만큼이라 50%가 1바퀴 */
+}
+
+/* 프로그레스 증가 */
+@keyframes progressGrow {
+	0% {
+		width: 30%;
+	}
+
+	70% {
+		width: 80%;
+	}
+
+	100% {
+		width: 30%;
+	}
+}
+
+
+@keyframes goalPop {
+	0% {
+		opacity: 0;
+		transform:  scale(0.9);
+	}
+
+	60% {
+		opacity: 0;
+		transform:  scale(0.9);
+	}
+
+	70% {
+		opacity: 1;
+		transform:  scale(1.05);
+	}
+
+	78% {
+		transform:  scale(1);
+		opacity: 1;
+	}
+
+	100% {
+		opacity: 0;
+		transform: scale(0.9);
+	}
+}
+
+
+/* 떠오르며 등장 */
+@keyframes commentFloat {
+
+	0% {
+		opacity: 0;
+		transform: translateY(1rem) scale(0.9);
+		filter: blur(1px);
+	}
+
+	15% {
+		opacity: 1;
+		transform: translateY(0px) scale(1.03);
+		filter: blur(0px);
+	}
+
+	22% {
+		transform: translateY(0px) scale(1);
+	}
+
+	70% {
+		opacity: 1;
+		transform: translateY(0px);
+	}
+
+	100% {
+		opacity: 0;
+		transform: translateY(-0.1rem);
+	}
+}
+
+
+/* 컬러 공통 */
+.c-primary {
+	color: #FF7F1D;
+}
+
+.c-secondary {
+	color: #FEE470;
+}
+
+
+/* 모바일 뷰 컨테이너 */
+.app-container {
+	/* 모바일 앱 스타일 너비 */
+	max-width: 480px;
+	margin: 0 auto;
+	/* 메인 배경색 */
+	background-color: #302F34;
+	min-height: 100vh;
+	position: relative;
+	/* 하단 고정 버튼 여백 */
+	padding-bottom: 90px;
+}
+
+/* 헤더 영역 */
+header {
+	display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  position: sticky;
+  top: 0;
+  background-color: #ffffff00;
+  backdrop-filter: blur(5px);
+  z-index: 100;
+}
+
+.logo-text {
+	font-size: 2rem;
+	font-weight: 800;
+	letter-spacing: 1px;
+	color: #ff6f00;
+}
+
+.share-btn {
+	background: none;
+	border: none;
+	color: #fff;
+	font-size: 0.9rem;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	gap: 5px;
+	padding: 6px 12px;
+	border-radius: 20px;
+	background-color: #222;
+}
+
+
+
+/* 서베이 크루 배너 */
+.survey-banner {
+	background: linear-gradient(135deg, #2a2a2a, #1a1a1a);
+	border: 1px solid #444;
+	border-radius: 12px;
+	padding: 25px 20px;
+	text-align: center;
+	margin-top: 20px;
+}
+
+.survey-banner h3 {
+	color: #fff;
+	margin-bottom: 10px;
+	font-size: 1.2rem;
+}
+
+.survey-banner p {
+	color: #bbb;
+	font-size: 0.9rem;
+}
+
+/* 유의사항 (회색 작은 글씨) */
+.notice {
+	background-color: #111;
+	padding: 30px 20px;
+	font-size: 0.75rem;
+	color: #878787;
+	border-top: 1px solid #222;
+	text-align: left;
+}
+
+.notice h2 {
+	text-align: center;
+	font-size: 0.84rem;
+}
+
+.notice strong {
+	color: #888;
+	display: block;
+	margin-bottom: 8px;
+	margin-top: 15px;
+}
+
+.notice ul {
+	padding-left: 15px;
+	margin-bottom: 15px;
+}
+
+.notice li {
+	margin-bottom: 5px;
+}
+
+/* 하단 고정 버튼 */
+.bottom-cta {
+	position: fixed;
+	bottom: 0;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 100%;
+	max-width: 480px;
+	/* 컨테이너 너비와 동일하게 */
+	padding: 15px 20px 25px 20px;
+	/* 아이폰 하단 바 고려 패딩 */
+	background: linear-gradient(to top, #0a0a0a 70%, transparent);
+	z-index: 1000;
+}
+
+.cta-btn {
+	display: block;
+	width: 100%;
+	background-color: #ffd02e;
+	color: #ffffff;
+	text-align: center;
+	padding: 16px 0;
+	border-radius: 8px;
+	font-size: 1.1rem;
+	font-weight: 800;
+	text-decoration: none;
+	box-shadow: 0 2px 5px rgba(255, 196, 0, 0.3);
+	border: none;
+	cursor: pointer;
+	transition: transform 0.2s;
+}
+
+.cta-btn:active {
+	transform: scale(0.98);
+}
+
+
+
+/* 섹션 공통 스타일 */
+section {
+	padding: 40px 16px;
+	text-align: center;
+}
+
+/* 섹션 클래스 스타일 */
+.section {
+	&.hero {
+		.section-title {
+			font-family: "Escoredream", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+			font-size: 1.5rem;
+			font-weight: 500;
+			span.hg {
+				color : #FF7F1D;
+			}
+			.accent {
+				font-family: "AliceDigitalLearning", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+				font-size: 2.25rem;
+				font-weight: 700;
+			}
+		}
+		.section-description {
+			font-family: "Escoredream", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+			font-size: 1rem;
+			font-weight: 500;
+			span.hg {
+				color : #FEE470;
+			}
+		}
+		.section-description-wrap {
+			margin-top: 1rem;
+		}
+		.section-content-wrap {
+			.main-logo {
+				width: 100%;
+				padding-top: 50px;
+				padding-left: 50px;
+				padding-right: 50px;
+				padding-bottom: 30px;
+			}
+		}
+	}
+
+	&.intro {
+		background-color: #ffffff;
+		color : #302F34;
+		.section-accent {
+			font-family: "AliceDigitalLearning", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+			font-size: 2rem;
+			font-weight: 700;
+			color : #FF7F1D;
+		}
+
+		.section-title {
+			font-size: 1.5rem;
+			font-weight: 800;
+			span.hg {
+				color : #FF7F1D;
+			}
+		}
+		.section-description {
+			font-size: 0.875rem;
+			font-weight: 700;
+			
+			span.hg {
+				/* color : #FEE470; */
+				background-color: #FEE470;
+			}
+		}
+		.section-description-wrap {
+				display: flex;
+				flex-direction: column;
+				row-gap: 0.75rem;
+				margin-top: 1rem;
+		}
+
+		
+		.card-wrap {
+			margin-top: 1.5rem;
+		}
+		.card {
+			background-color: #F3F4F6;
+			padding-top: 2.2rem;
+			.card-title {
+				font-size: 1.25rem;
+				font-weight: 800;
+			}
+			.card-description {
+				font-size: 0.875rem;
+				font-weight: 700;
+			}
+			.card-description-wrap {
+				margin-top: 0.3rem;
+			}
+
+			
+			.card-content-wrap {
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				margin-top: 1.25rem;
+				position: relative;
+			}
+			.img-description {
+				width: calc(80% - 3rem);
+				text-align: right;
+				font-size: 0.5rem;
+				font-weight: 400;
+				color: #777777;
+				position: absolute;
+				bottom: 0;
+				&.center {
+					text-align: center;
+				}
+			}
+			.card-content-img {
+				width: 80%;
+				border: 0.5rem solid #ebebeb;
+        border-top-left-radius: 3rem;
+        border-top-right-radius: 3rem;
+        border-bottom-width: 0;
+				&.width-50 {
+					width: 50%;
+				}
+			}
+
+			.img-ornament-wrap {
+					height: 100%;
+					position: absolute;
+					padding-top: 10%;
+					display: flex;
+					flex-direction: column;
+					padding-bottom: 5%;
+					justify-content: space-around;
+					div {
+						background: #ffffff;
+						padding-top: 0.6rem;
+						padding-bottom: 0.6rem;
+						padding-left: 0.5rem;
+						padding-right: 0.5rem;
+						border-radius: 500px;
+						border: 1px solid #818181;
+						box-shadow: 7px 3px 25px -5px rgba(50, 50, 50, 0.361);
+						color: #3D3D3D;
+
+						/* 초기 상태 */
+						opacity: 0;
+						transform: translateY(1rem) scale(0.9);
+						filter: blur(1px);
+
+						/* 등장 애니메이션 */
+						animation: commentFloat 4s ease-out infinite;
+					}
+
+					div:nth-child(1) {
+						margin-left: 10rem;
+						font-size: 0.625rem;
+						animation-delay: 1.2s;
+						
+					}
+					div:nth-child(2) {
+						margin-right: 9rem;
+						font-size: 0.75rem;
+						animation-delay: 0.6s;
+					}
+					div:nth-child(3) {
+						margin-left: 5rem;
+						margin-right: 3rem;
+						font-size: 0.938rem;
+
+						animation-delay: 0s;
+					}
+			}
+
+			.task-item-line-decorate {
+				width: 100%;
+				height: 100%;
+				background-color: #9c959600;
+				background: linear-gradient(90deg, #f3f4f6 15%, #f3f4f600 36%, #f3f4f600 60%, #f3f4f6 80%);
+				position: absolute;
+				bottom: 0;
+				z-index: 1;
+				overflow: hidden;
+			}
+
+			.task-item-line-wrap {
+				display: flex;
+				width: 100%;
+				flex-direction: column;
+				row-gap: 0.3rem;
+				.task-item-line {
+					display: flex;
+					flex-direction: row;
+					column-gap: 0.625rem;
+					width: fit-content;
+					animation: marquee 12s linear infinite; /* ← 애니메이션 추가 */
+					.item {
+						background-color: #ffffff;
+						font-size: 0.75rem;
+						border-radius: 0.625rem;
+						color: #FF7F1D;
+						border: 1px solid #FF7F1D;
+            padding: 0.625rem;
+						white-space: nowrap; /* ← 줄바꿈 방지 */
+					}
+				}
+				.task-item-line:nth-child(2) {
+					animation-direction: reverse;
+					animation-duration: 18s;
+					border-color: #F37021;
+					color: #F37021;
+				}
+			}
+		}
+		.card:nth-child(3){
+			padding-bottom: 2.2rem;
+			overflow: hidden;
+		}
+	}
+
+	&.benefit {
+		background-color: #ffffff;
+		color : #302F34;
+		.section-title {
+			font-size: 1.5rem;
+			font-weight: 800;
+		}
+		.section-description {
+			font-size: 0.875rem;
+			font-weight: 700;
+		}
+		.section-description-wrap {
+			display: flex;
+			flex-direction: column;
+			margin-top: 1rem;
+		}
+
+		.card-wrap {
+			margin-top: 1rem;
+		}
+
+		.card {
+			padding-top: 1.5rem;
+			padding-bottom: 1.5rem;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			.card-title {
+				font-size: 1.25rem;
+			}
+			.part-type {
+				font-size: 0.75rem;
+				font-weight: 800;
+				color: #ffffff;
+				padding-left: 0.625rem;
+				padding-right: 0.625rem;
+				padding-top: 0.438rem;
+				padding-bottom: 0.438rem;
+				border-radius: 100px;
+				width: fit-content;
+				margin-bottom: 0.5rem;
+			}
+		}
+
+		.part + .part {
+			margin-top: 2.5rem;
+		}
+		.part.crea .card{
+			background-color: #FFF1B5;
+			p.hg {
+				color : #FFA600;
+			}
+			span.accent {
+				color : #FFA600;
+				font-family: 'NanumSquareNeo';
+				font-weight: 800;
+			}
+			.part-type {
+				background-color: #FFBF33;
+			}
+
+			.card-content-wrap {
+				width: calc(100% - 2.5rem);
+				background-color: #ffffff;
+				border-radius: 0.625rem;
+				margin-top: 1rem;
+				padding-top: 1rem;
+        padding-bottom: 1rem;
+				display: flex;
+        flex-direction: column;
+        row-gap: 1rem;
+        align-items: center;
+			}
+			.content-text {
+				font-size: 0.75rem;
+				font-weight: 700;
+				span.hg {
+					font-weight: 800;
+					color: #FFA600;
+				}
+			}
+			.progress {
+				width: 90%;
+				height: 1rem;
+				border-radius: 1000px;
+				background-color: #e9e9e9;
+				position: relative;
+			}
+			.point {
+				width: 0.4rem;
+				height: 0.4rem;
+				background-color: #FFA600;
+				position: absolute;
+				z-index: 1;
+				border-radius: 1000px;
+				margin: 0.3rem;
+			}
+			.progress-innerbar {
+				width: 30%;
+				height: 1rem;
+				background: linear-gradient(0deg, #a68426 10%, #f2cc64 25%, #ffd129 100%);
+				position: absolute;
+				z-index: 0;
+				border-radius: 1000px;
+				animation: progressGrow 4s ease-in-out infinite;
+			}
+
+			.goal-wrap {
+				position: relative;
+				opacity: 0;
+				transform: scale(0.9);
+				animation: goalPop 4s ease-in-out infinite;
+			}
+
+			.goal {
+				font-size: 0.6rem;
+        border-radius: 10000px;
+        color: #ffffff;
+        width: 4rem;
+        background-color: #2f2f2f;
+        position: absolute;
+        right: 0;
+        top: -2rem;
+        padding: 0.4rem;
+			}
+
+			.g-1 {
+				background-color: #2f2f2f;
+				width: 0.4rem;
+				height: 0.4rem;
+				transform: rotate(133deg);
+				position: absolute;
+				right: 1.8rem;
+				top: -0.5rem;
+			}
+
+		}
+
+		.part.surv .card{
+			background-color: #FFE6D8;
+			p.hg {
+				color : #FF8800;
+			}
+			.part-type {
+				background-color: #FF8800;
+			}
+
+			.card-description {
+				color: #bcbcbc;
+				font-size: 0.75rem;
+			}
+
+			.card-content-wrap {
+					width: 90%;
+					overflow: hidden;
+					margin-top: 1rem;
+			}
+			.content-item {
+				font-size: 1.2rem;
+				white-space: nowrap;
+				margin-left: -12rem;
+				color: #9a868663;
+			}
+			.content-item:nth-child(2) {
+				font-size: 1.8rem;
+				white-space: nowrap;
+				margin-left: 11rem;
+				color: #97868663;
+			}
+		}
+
+		
+	}
+
+	&.outro {
+		.section-title {
+			font-size: 1.5rem;
+			font-weight: 800;
+		}
+		.section-description {
+			font-size: 0.875rem;
+			font-weight: 700;
+		}
+		.section-description-wrap {
+			display: flex;
+			flex-direction: column;
+			margin-top: 1rem;
+		}
+
+		.button_wrap {
+			.surv-btn {
+				padding-top : 1.25rem;
+				padding-bottom: 1.25rem;
+				padding-left: 2.5rem;
+				padding-right: 2.5rem;
+				color: #ffffff;
+				border-radius: 1000px;
+				background-color: #FFBF33;
+				margin: 1.25rem;
+				border: 0px solid;
+				cursor: pointer;
+				transition: transform 0.2s;
+			}
+			.surv-btn:active {
+				transform: scale(0.98);
+			}
+		}
+
+		.text_btn_desc {
+			font-weight: 500;
+			color: #616161;
+		}
+
+	}
+
+	.card-wrap {
+		display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+		
+		.card {
+			width: 100%;
+			border-radius: 1.25rem;
+		}
+		.card-description-wrap {
+			display: flex;
+			flex-direction: column;
+		}
+		.card-content-wrap {
+			width: 100%;
+		}
+	}
+}
+
+
